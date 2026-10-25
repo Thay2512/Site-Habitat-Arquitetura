@@ -1,139 +1,136 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Habitat - Arquitetura</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sora:wght@100..800&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habitat - Arquitetura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <header>
-        <img src="img/habitat-logo.svg" alt="Logo Habitat Arquitetura e Urbanismo" id="logo">
+  <header>
+    <div class="container header-conteudo">
+      <nav>
+        <ul class="lista-header">
+          <li><a href="https://wa.me/553584567372" target="_blank" class="btn btn-azul">ORÇAMENTO</a></li>
+          <li><a href="#sobre">SOBRE</a></li>
+          <li><a href="#servicos">SERVIÇOS</a></li>
+          <li><a href="#contato">CONTATO</a></li>
+          
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-        <nav>
-            <ul class="lista-header">
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#servicos">Serviços</a></li>
-                <li><a href="#contato">Contato</a></li>
-                <li><a href="https://wa.me/553584567372" target="_blank" class="btn-header">Orçamento</a></li>
-            </ul>
-        </nav>
-    </header>
+  <main>
+    <!-- Topo -->
+    <section class="hero grade-tecnica">
+      <div class="forma forma-azul"></div>
+      <div class="forma forma-amarela"></div>
 
-    <main>
-        <div class="sobre-imagem">
-                <img src="img/projeto-arquitetura.jpg" alt="Desenho técnico e plantas de arquitetura" id="img-sobre">
-            </div>
-        <section id="sobre" class="sobre">
-            <div class="sobre-conteudo">
-                <h1>Do rigor técnico à excelência estética</h1>
-                <p>Formado em Arquitetura e Urbanismo pela Universidade Federal de Alfenas, Roosevelt Ferreira Teixeira construiu sua carreira transitando entre dois universos que raramente se encontram: a gestão pública e o mercado privado de grande porte.
-                </p>
-                <p>Essa dupla vivência trouxe ao escritório uma qualidade rara: a capacidade de antecipar exigências técnicas e burocráticas antes mesmo que elas se tornem um obstáculo para o cliente.
-                </p>
-                <p>Atuamos em todas as etapas da construção, do estudo preliminar e aprovação junto aos órgãos competentes até o acompanhamento da obra, oferecendo ao cliente a tranquilidade de ter um único ponto de contato confiável do início ao fim do projeto.</p>
-            </div>
-            <div class="diferenciais">
-                    <div class="card-diferencial">
-                        <h2>Visão completa da obra</h2>
-                        <p>Da aprovação legal à execução, acompanhamos cada etapa.</p>
-                    </div>
+      <div class="container hero-grid">
+        <div class="hero-texto">
+          <p class="etiqueta">Arquitetura e Urbanismo</p>
+          <h1>Do rigor técnico à <span class="destaque">excelência estética</span></h1>
+          <p class="hero-sub">Do estudo preliminar à entrega da obra, um único ponto de contato confiável para o seu projeto.</p>
+          <div class="hero-botoes">
+            <a href="https://wa.me/553584567372" target="_blank" class="btn btn-amarelo">Solicitar orçamento</a>
+            <a href="#servicos" class="link-seta">Ver serviços →</a>
+          </div>
+        </div>
+        <div class="hero-imagem">
+          <img src="img/logo-habitat.svg" alt="Desenho técnico e plantas de arquitetura">
+        </div>
+      </div>
+    </section>
 
-                    <div class="card-diferencial">
-                        <h2>Experiência público-privada</h2>
-                        <p>Trânsito único entre prefeituras e grandes construtoras.</p>
-                    </div>
+    <!-- Números -->
+    <section class="numeros">
+      <div class="container numeros-grid">
+        <div><strong>+15</strong><span>anos de experiência</span></div>
+        <div><strong>+300</strong><span>projetos aprovados</span></div>
+        <div><strong>5</strong><span>áreas de atuação</span></div>
+        <div><strong>100%</strong><span>dentro das normas</span></div>
+      </div>
+    </section>
 
-                    <div class="card-diferencial">
-                        <h2>Atendimento personalizado</h2>
-                        <p>Um ponto de contato só, do projeto à entrega.</p>
-                    </div>
+    <!-- Sobre -->
+    <section id="sobre" class="container sobre">
+      <div class="sobre-conteudo">
+        <h2 class="titulo">Quem somos</h2>
+        <p>Formado em Arquitetura e Urbanismo pela Universidade de Alfenas, Roosevelt Ferreira Teixeira construiu sua carreira transitando entre dois universos que raramente se encontram: a gestão pública e o mercado privado.</p>
+        <p>Essa dupla vivência trouxe ao escritório uma qualidade rara: a capacidade de antecipar exigências técnicas e burocráticas antes mesmo que elas se tornem um obstáculo para o cliente.</p>
+        <p>Atuamos em todas as etapas da construção, do estudo preliminar e aprovação junto aos órgãos competentes até o acompanhamento da obra, oferecendo ao cliente a tranquilidade de ter um único ponto de contato confiável do início ao fim do projeto.</p>
+      </div>
+      <div class="diferenciais">
+        <div class="card"><h3>Visão completa da obra</h3><p>Da aprovação legal à execução, acompanhamos cada etapa.</p></div>
+        <div class="card"><h3>Experiência público-privada</h3><p>Trânsito único entre prefeituras e grandes construtoras.</p></div>
+        <div class="card"><h3>Atendimento personalizado</h3><p>Um ponto de contato só, do projeto à entrega.</p></div>
+        <div class="card"><h3>Regularidade garantida</h3><p>Projetos sempre dentro das normas técnicas e legais.</p></div>
+      </div>
+    </section>
 
-                    <div class="card-diferencial">
-                        <h2>Regularidade garantida</h2>
-                        <p>Projetos sempre dentro das normas técnicas e legais.</p>
-                    </div>
-                </div>
-        </section>
+    <!-- Serviços -->
+    <section id="servicos" class="servicos grade-tecnica">
+      <div class="container">
+        <h2 class="titulo">Nossos serviços</h2>
+        <div class="servicos-container">
+          <div class="card servico-card">
+            <svg viewBox="0 0 100 100" class="icone"><polygon points="0,60 50,20 100,60 100,100 0,100" class="azul"/><polygon points="0,100 100,80 100,100" class="amarelo"/></svg>
+            <h3>Projeto Residencial</h3>
+            <p>Desenvolvimento de casas e residências personalizadas. Unimos conforto, estética e funcionalidade para transformar suas ideias no lar ideal.</p>
+          </div>
+          <div class="card servico-card">
+            <svg viewBox="0 0 100 100" class="icone"><polygon points="10,100 10,30 55,10 55,100 60,100 60,45 95,55 95,100" class="azul"/><polygon points="0,100 100,80 100,100" class="amarelo"/></svg>
+            <h3>Projeto Comercial</h3>
+            <p>Planejamento de lojas, escritórios e edifícios comerciais focados na melhor experiência do cliente, eficiência de fluxo e valorização do seu negócio.</p>
+          </div>
+          <div class="card servico-card">
+            <svg viewBox="0 0 100 100" class="icone"><polygon points="50,5 85,60 70,100 30,100 15,60" class="azul"/><polygon points="0,100 100,80 100,100" class="amarelo"/></svg>
+            <h3>Projeto para Corpo de Bombeiros</h3>
+            <p>Elaboração e aprovação de Projetos de Prevenção e Combate a Incêndio e Pânico (AVCB / CLCB), garantindo a segurança e adequação do seu imóvel às normas vigentes.</p>
+          </div>
+          <div class="card servico-card">
+            <svg viewBox="0 0 100 100" class="icone"><polygon points="10,20 90,5 90,95 10,80" class="azul"/><polygon points="0,100 100,80 100,100" class="amarelo"/></svg>
+            <h3>Regularização de Imóveis</h3>
+            <p>Adequação legal de construções existentes junto às prefeituras e órgãos competentes, resolvendo pendências burocráticas com agilidade e precisão.</p>
+          </div>
+          <div class="card servico-card">
+            <svg viewBox="0 0 100 100" class="icone"><polygon points="5,90 50,5 95,90" class="azul"/><polygon points="0,100 100,80 100,100" class="amarelo"/></svg>
+            <h3>Levantamento de Área</h3>
+            <p>Medição detalhada e técnica de terrenos, lotes e edifícios para desmembramentos, unificações, reformas ou atualizações cadastrais.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- Contato -->
+    <section id="contato" class="container contato">
+      <div class="forma forma-contato"></div>
+      <h2 class="titulo">Fale conosco</h2>
+      <p class="subtitulo-contato">Estamos prontos para entender a sua necessidade e tirar o seu projeto do papel com segurança.</p>
+      <div class="contato-grid">
+        <ul class="info-contato">
+          <li><strong>Endereço</strong><p>R. Marechal Deodoro, 887 - Paraisópolis, MG, 37660-000</p></li>
+          <li><strong>Telefone / WhatsApp</strong><p><a href="https://wa.me/553584567372" target="_blank">(35) 98456-7372</a></p></li>
+          <li><strong>E-mail</strong><p><a href="mailto:contato@habitatarquitetura.com.br">habitatroosevelt@yahoo.com.br</a></p></li>
+          <li><a href="https://wa.me/553584567372" target="_blank" class="btn btn-azul">Solicitar orçamento</a></li>
+        </ul>
+        <iframe class="mapa"
+          src="https://maps.google.com/maps?q=R.%20Cel.%20Francisco%20Granado,%20887%20-%20Parais%C3%B3polis,%20MG,%2037660-000&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
 
-        <section id="servicos" class="servicos">
-            <h1>Nossos Serviços</h1>
+  <footer>
+    <p>&copy; 2026 Habitat Arquitetura e Urbanismo. Todos os direitos reservados.</p>
+  </footer>
 
-            <div class="servicos-container">
-                <div class="servico-card">
-                    <h2>Projeto Residencial</h2>
-                    <p>Desenvolvimento de casas e residências personalizadas. Unimos conforto, estética e funcionalidade para transformar suas ideias no lar ideal.</p>
-                </div>
-
-                <div class="servico-card">
-                    <h2>Projeto Comercial</h2>
-                    <p>Planejamento de lojas, escritórios e edifícios comerciais focados na melhor experiência do cliente, eficiência de fluxo e valorização do seu negócio.</p>
-                </div>
-
-                <div class="servico-card">
-                    <h2>Projeto para Corpo de Bombeiros</h2>
-                    <p>Elaboração e aprovação de Projetos de Prevenção e Combate a Incêndio e Pânico (AVCB / CLCB), garantindo a segurança e adequação do seu imóvel às normas vigentes.</p>
-                </div>
-
-                <div class="servico-card">
-                    <h2>Regularização de Imóveis</h2>
-                    <p>Adequação legal de construções existentes junto às prefeituras e órgãos competentes, resolvendo pendências burocráticas com agilidade e precisão.</p>
-                </div>
-
-                <div class="servico-card">
-                    <h2>Levantamento de Área</h2>
-                    <p>Medição detalhada e técnica de terrenos, lotes e edifícios para desmembramentos, unificações, reformas ou atualizações cadastrais.</p>
-                </div>
-            </div>
-        </section>
-
-
-        <section id="contato" class="contato">
-            <h1>Fale Conosco</h1>
-            <p class="subtitulo-contato">Estamos prontos para entender a sua necessidade e tirar o seu projeto do papel com segurança.</p>
-
-            <div class="contato-grid">
-                <div class="info-contato">
-                    <ul>
-                        <li>
-                            <strong>Endereço:</strong>
-                            <p>R. Marechal Deodoro, 887 - Paraisópolis, MG, 37660-000</p>
-                        </li>
-                        <li>
-                            <strong>Telefone / WhatsApp:</strong>
-                            <p><a href="https://wa.me/553584567372" target="_blank">(35) 98456-7372</a></p>
-                        </li>
-                        <li>
-                            <strong>E-mail:</strong>
-                            <p><a href="mailto:contato@habitatarquitetura.com.br">contato@habitatarquitetura.com.br</a></p>
-                        </li>
-                    </ul>
-
-                    <a href="https://wa.me/553584567372" target="_blank" class="btn-orcamento">Solicitar Orçamento</a>
-                </div>
-
-                <div class="mapa-localizacao">
-                    <iframe 
-                        src="https://maps.google.com/maps?q=R.%20Marechal%20Deodoro,%20887%20-%20Parais%C3%B3polis,%20MG,%2037660-000&t=&z=16&ie=UTF8&iwloc=&output=embed" 
-                        allowfullscreen 
-                        loading="lazy" 
-                        referrerpolicy="no-referrer-when-downgrade">
-                    </iframe>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Habitat Arquitetura e Urbanismo. Todos os direitos reservados.</p>
-    </footer>
+  <a href="https://wa.me/553584567372" target="_blank" class="btn btn-amarelo whatsapp-fixo">WhatsApp</a>
 
 </body>
 </html>
