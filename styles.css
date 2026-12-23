@@ -296,7 +296,28 @@ footer {
   .hero h1 { font-size: 2.6rem; }
 }
 @media (max-width: 600px) {
-  .lista-header li:not(:last-child) { display: none; }
+  .header-conteudo {
+    flex-direction: column;
+    gap: .5rem;
+    padding: .6rem 1rem;
+  }
+  .header-conteudo nav {
+    width: 100%;
+  }
+  .lista-header {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: .5rem .75rem;
+  }
+  .lista-header a:not(.btn) {
+    font-size: .8rem;
+    white-space: nowrap;
+  }
+  .lista-header .btn {
+    padding: .45rem .85rem;
+    font-size: .8rem;
+    white-space: nowrap;
+  }
   .servicos-container, .diferenciais { grid-template-columns: 1fr; }
   .titulo { font-size: 1.9rem; }
   .forma-azul { width: 300px; height: 250px; }
